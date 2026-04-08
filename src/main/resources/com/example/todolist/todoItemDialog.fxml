@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<GridPane xmlns="http://javafx.com/javafx/8"
+          xmlns:fx="http://javafx.com/fxml/1"
+          fx:controller="com.example.todolist.DialogController"
+          hgap="10" vgap="10">
+
+    <Label text="Description courte:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+    <TextField fx:id="shortDescField" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+    <Label text="Détails:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+    <TextArea fx:id="detailsArea" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+    <Label text="Date d'échéance:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+    <DatePicker fx:id="deadlinePicker" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+
+</GridPane>
