@@ -1,0 +1,322 @@
+/* ===== VARIABLES ET THÈME ===== */
+.root {
+    -fx-primary: #4361ee;
+    -fx-secondary: #3a0ca3;
+    -fx-success: #4cc9f0;
+    -fx-danger: #f72585;
+    -fx-warning: #f8961e;
+    -fx-light: #f8f9fa;
+    -fx-dark: #212529;
+    -fx-gray: #6c757d;
+
+    -fx-font-family: "Segoe UI", "Roboto", sans-serif;
+    -fx-background-color: linear-gradient(to bottom, #f8f9fa, #e9ecef);
+}
+
+/* ===== LAYOUT PRINCIPAL ===== */
+.vbox {
+    -fx-background-color: transparent;
+}
+
+.border-pane {
+    -fx-background-color: transparent;
+}
+
+/* ===== TOOLBAR MODERNE ===== */
+.tool-bar {
+    -fx-background-color: linear-gradient(to right, #4361ee, #3a0ca3);
+    -fx-padding: 12px 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0.5, 0, 2);
+}
+
+.tool-bar .button {
+    -fx-background-color: rgba(255,255,255,0.2);
+    -fx-text-fill: white;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 20px;
+    -fx-font-weight: 600;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-border-color: rgba(255,255,255,0.3);
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 5, 0.3, 0, 1);
+}
+
+.tool-bar .button:hover {
+    -fx-background-color: rgba(255,255,255,0.3);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+    -fx-translate-y: -1px;
+}
+
+.tool-bar .button:pressed {
+    -fx-background-color: rgba(255,255,255,0.4);
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.tool-bar .separator {
+    -fx-padding: 0 15px;
+}
+
+/* ===== MENU BAR ÉLÉGANT ===== */
+.menu-bar {
+    -fx-background-color: white;
+    -fx-padding: 8px 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 8, 0.3, 0, 2);
+    -fx-border-color: #e9ecef;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.menu-bar .menu {
+    -fx-text-fill: #495057;
+    -fx-font-weight: 600;
+    -fx-padding: 8px 15px;
+}
+
+.menu-bar .menu:hover {
+    -fx-background-color: #f8f9fa;
+    -fx-background-radius: 5px;
+}
+
+.menu-bar .menu:showing {
+    -fx-background-color: #4361ee;
+    -fx-text-fill: white;
+}
+
+.menu-bar .menu-item {
+    -fx-background-color: white;
+    -fx-text-fill: #495057;
+    -fx-padding: 10px 20px;
+}
+
+.menu-bar .menu-item:hover {
+    -fx-background-color: #4361ee;
+    -fx-text-fill: white;
+}
+
+.menu-bar .separator-menu-item {
+    -fx-padding: 5px 0;
+}
+
+/* ===== ZONE DE FILTRES PROFESSIONNELLE ===== */
+.hbox {
+    -fx-background-color: white;
+    -fx-padding: 20px;
+    -fx-border-color: #e9ecef;
+    -fx-border-width: 0 0 1px 0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 5, 0.2, 0, 1);
+}
+
+.hbox .label {
+    -fx-text-fill: #495057;
+    -fx-font-weight: 600;
+    -fx-font-size: 14px;
+}
+
+/* ===== COMPOSANTS DE FORMULAIRE ===== */
+.date-picker {
+    -fx-background-color: white;
+    -fx-border-color: #dee2e6;
+    -fx-border-radius: 6px;
+    -fx-padding: 8px 12px;
+    -fx-font-size: 14px;
+}
+
+.date-picker:focused {
+    -fx-border-color: #4361ee;
+    -fx-effect: dropshadow(gaussian, rgba(67, 97, 238, 0.3), 5, 0.3, 0, 0);
+}
+
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #dee2e6;
+    -fx-border-radius: 6px;
+    -fx-padding: 8px 12px;
+    -fx-font-size: 14px;
+}
+
+.text-field:focused {
+    -fx-border-color: #4361ee;
+    -fx-effect: dropshadow(gaussian, rgba(67, 97, 238, 0.3), 5, 0.3, 0, 0);
+}
+
+/* ===== BOUTONS DE FILTRE ===== */
+.button {
+    -fx-background-color: #6c757d;
+    -fx-text-fill: white;
+    -fx-background-radius: 6px;
+    -fx-padding: 8px 16px;
+    -fx-font-weight: 600;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #5a6268;
+    -fx-translate-y: -1px;
+}
+
+.button:pressed {
+    -fx-background-color: #545b62;
+    -fx-translate-y: 0px;
+}
+
+/* ===== LISTVIEW MODERNE ===== */
+.list-view {
+    -fx-background-color: white;
+    -fx-border-color: #e9ecef;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 5, 0.2, 0, 1);
+}
+
+.list-view .scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+
+.list-view .scroll-bar:vertical .thumb {
+    -fx-background-color: #ced4da;
+    -fx-background-radius: 4px;
+}
+
+.list-view .scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #adb5bd;
+}
+
+/* ===== CELLULES DE LISTE AVEC DESIGN MODERNE ===== */
+.list-cell {
+    -fx-padding: 15px 20px;
+    -fx-border-color: #f8f9fa;
+    -fx-border-width: 0 0 1px 0;
+    -fx-background-color: white;
+    -fx-font-size: 14px;
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: #f8f9fa;
+    -fx-translate-x: 2px;
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: linear-gradient(to right, #4361ee, #3a0ca3);
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(67, 97, 238, 0.3), 10, 0.5, 0, 2);
+}
+
+.list-cell:filled:selected .label {
+    -fx-text-fill: white !important;
+}
+
+/* ===== PANEL DE DÉTAILS ===== */
+.vbox#detailsPanel {
+    -fx-background-color: white;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 5, 0.2, 0, 1);
+    -fx-border-color: #e9ecef;
+}
+
+/* ===== TEXTAREA ÉLÉGANTE ===== */
+.text-area {
+    -fx-background-color: #f8f9fa;
+    -fx-border-color: #e9ecef;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 15px;
+    -fx-font-size: 14px;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.text-area .content {
+    -fx-background-color: #f8f9fa;
+    -fx-background-radius: 6px;
+}
+
+.text-area:focused {
+    -fx-border-color: #4361ee;
+}
+
+/* ===== ZONE DE DATE D'ÉCHÉANCE ===== */
+.hbox#deadlineBox {
+    -fx-background-color: #f8f9fa;
+    -fx-padding: 15px;
+    -fx-border-radius: 0 0 8px 8px;
+    -fx-background-radius: 0 0 8px 8px;
+}
+
+.hbox#deadlineBox .label {
+    -fx-text-fill: #495057;
+    -fx-font-weight: 600;
+    -fx-font-size: 16px;
+}
+
+#deadlineLabel {
+    -fx-text-fill: #f72585;
+    -fx-font-weight: 700;
+    -fx-font-size: 16px;
+}
+
+/* ===== ÉTATS DES TÂCHES ===== */
+.list-cell:overdue {
+    -fx-background-color: #fff5f5;
+    -fx-border-color: #fecaca;
+}
+
+.list-cell:today {
+    -fx-background-color: #fffaf0;
+    -fx-border-color: #fed7aa;
+}
+
+.list-cell:future {
+    -fx-background-color: #f0fff4;
+    -fx-border-color: #c6f6d5;
+}
+
+/* ===== ANIMATIONS DOUCES ===== */
+.list-cell {
+    -fx-transition: all 0.3s ease;
+}
+
+.button {
+    -fx-transition: all 0.2s ease;
+}
+
+/* ===== RÉPONSES AUX INTERACTIONS ===== */
+.list-cell:filled:pressed {
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+/* ===== SCROLLBARS PERSONNALISÉES ===== */
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #ced4da;
+    -fx-background-radius: 4px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #adb5bd;
+}
+
+.scroll-bar .increment-button, .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+/* ===== EFFETS DE PROFONDEUR ===== */
+.elevated {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0.5, 0, 2);
+}
+
+.elevated-medium {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 8, 0.3, 0, 2);
+}
+
+.elevated-light {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 5, 0.2, 0, 1);
+}

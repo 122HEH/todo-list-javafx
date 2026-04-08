@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.todolist.Controller"
+      spacing="0"
+      stylesheets="@style.css">
+
+    <!-- ToolBar avec style moderne -->
+    <ToolBar>
+        <Button text="➕ Nouveau" onAction="#showNewItemDialog" styleClass="toolbar-button"/>
+        <Separator/>
+        <Button text="🗑️ Supprimer" onAction="#deleteSelectedItem" styleClass="toolbar-button"/>
+    </ToolBar>
+
+    <!-- Contenu principal -->
+    <BorderPane fx:id="mainBorderPane" VBox.vgrow="ALWAYS" styleClass="border-pane">
+        <top>
+            <VBox spacing="0">
+                <!-- MenuBar -->
+                <MenuBar>
+                    <Menu text="File">
+                        <MenuItem text="New..." onAction="#showNewItemDialog"/>
+                        <SeparatorMenuItem/>
+                        <MenuItem text="Exit" onAction="#exitApplication"/>
+                    </Menu>
+                </MenuBar>
+
+                <!-- Zone de filtres -->
+                <HBox spacing="15" alignment="CENTER_LEFT" style="-fx-padding: 20px;">
+                    <Label text="Filtrer par date:" styleClass="filter-label"/>
+                    <DatePicker fx:id="dateDebutPicker" promptText="Date début"/>
+                    <Label text="à" styleClass="filter-label"/>
+                    <DatePicker fx:id="dateFinPicker" promptText="Date fin"/>
+                    <Button text="Reset" onAction="#resetFilter" styleClass="filter-button"/>
+
+                    <Label text="Filtrer par nom:" styleClass="filter-label"/>
+                    <TextField fx:id="searchField" promptText="Rechercher une tâche..." styleClass="search-field"/>
+                </HBox>
+            </VBox>
+        </top>
+
+        <left>
+            <ListView fx:id="todoListView" prefWidth="350" styleClass="todo-list"/>
+        </left>
+
+        <center>
+            <VBox styleClass="details-panel" BorderPane.alignment="CENTER">
+                <TextArea fx:id="itemDetailsTextArea" VBox.vgrow="ALWAYS" styleClass="details-textarea"/>
+                <HBox spacing="10" styleClass="deadline-box">
+                    <Label text="Échéance:" styleClass="deadline-label"/>
+                    <Label fx:id="deadlineLabel" styleClass="deadline-value"/>
+                </HBox>
+            </VBox>
+        </center>
+    </BorderPane>
+</VBox>
